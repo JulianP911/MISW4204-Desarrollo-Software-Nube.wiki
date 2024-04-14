@@ -1,3 +1,3 @@
 En el siguiente enlace, se encuentra el video respectivo a la sustentación 1:
 
-* (E1 - Video sustentación)[https://uniandes-my.sharepoint.com/:v:/g/personal/j_padilla_uniandes_edu_co/EcCWYWcv-MZNstaaIA8hcTUBeb_0f4jwCzo47rMdgQlvsA?e=2oXbZ6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D]
+* [E1 - Video sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/j_padilla_uniandes_edu_co/EcCWYWcv-MZNstaaIA8hcTUBeb_0f4jwCzo47rMdgQlvsA?e=2oXbZ6&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
