@@ -5,7 +5,7 @@
 * [Video sustentación](https://github.com/JulianP911/MISW4204-Desarrollo-Software-Nube/wiki/Video-sustentaci%C3%B3n-%E2%80%90-Entrega-1)
 -----------
 #### Entrega 2
-* [Colecciones, documentación y escenarios de pruebas en Postman]()
+* [Colecciones, documentación y escenarios de pruebas en Postman](https://github.com/JulianP911/MISW4204-Desarrollo-Software-Nube/tree/main/postman)
 * [Arquitectura de la aplicación](https://github.com/JulianP911/MISW4204-Desarrollo-Software-Nube/wiki/Arquitectura-de-la-aplicaci%C3%B3n-%E2%80%90-Entrega-2)
 * [Análisis de capacidad]()
 * [Video sustentación](https://github.com/JulianP911/MISW4204-Desarrollo-Software-Nube/wiki/Video-sustentaci%C3%B3n-%E2%80%90-Entrega-2)
