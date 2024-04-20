@@ -1,0 +1,3 @@
+En el siguiente enlace, se encuentra el video respectivo a la sustentación 2:
+
+* [E2 - Video sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/j_padilla_uniandes_edu_co/EcUQKisFyzRDqBF8RD7RECsB_QGukPCuB6hV7AM3PbTMgw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=g7yu6u)
